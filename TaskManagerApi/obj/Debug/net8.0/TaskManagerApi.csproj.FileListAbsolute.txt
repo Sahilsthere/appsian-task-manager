@@ -64,3 +64,4 @@ C:\Users\Sahil\OneDrive\Desktop\AppsianTechAssignments\Assignment 1\TaskManagerA
 C:\Users\Sahil\OneDrive\Desktop\AppsianTechAssignments\Assignment 1\TaskManagerApi\obj\Debug\net8.0\TaskManagerApi.pdb
 C:\Users\Sahil\OneDrive\Desktop\AppsianTechAssignments\Assignment 1\TaskManagerApi\obj\Debug\net8.0\TaskManagerApi.genruntimeconfig.cache
 C:\Users\Sahil\OneDrive\Desktop\AppsianTechAssignments\Assignment 1\TaskManagerApi\obj\Debug\net8.0\ref\TaskManagerApi.dll
+C:\Users\Sahil\OneDrive\Desktop\AppsianTechAssignments\Assignment 1\TaskManagerApi\obj\Debug\net8.0\TaskManagerApi.sourcelink.json
