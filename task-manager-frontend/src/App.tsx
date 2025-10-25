@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import axios from "axios";
 import { Task } from "./types";
 
-const API_URL = "http://localhost:5226/api/tasks";
+const API_URL = "https://appsian-task-manager.onrender.com/api/tasks";
 
 function App() {
   const [tasks, setTasks] = useState<Task[]>([]);
